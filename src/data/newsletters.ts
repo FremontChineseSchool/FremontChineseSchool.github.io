@@ -259,7 +259,8 @@ export const issues: NewsletterIssue[] = [
     // Calendar: every Google Calendar event 12/4–1/4 plus the proctor
     // briefing; ANCCS market left off (Angela). AC Makeup Class 2 moved from
     // 12/5 to Sun 12/6 per Angela (2026-12-01). The proctor sign-up deadline (12/1) has passed,
-    // so the dated wording is dropped until Angela confirms it is still open.
+    // so the dated wording is dropped; the form was still accepting responses
+    // on 12/1 when Angela approved the issue.
     // Draft token generated with `openssl rand -hex 3`.
     date: "2026-12-04",
     label: { en: "December 4, 2026", zh: "2026年12月4日" },
@@ -267,11 +268,7 @@ export const issues: NewsletterIssue[] = [
       en: "Welcome back from Thanksgiving! Classes resume Saturday, 12/5, with the final exam on 12/12.",
       zh: "感恩節假期結束，歡迎回來！12/5（六）恢復上課，12/12 期末考。",
     },
-    draft: "811347",
-    gaps: [
-      "Principal's note was drafted by Claude; waiting for Angela's OK.",
-      "Proctor sign-up deadline was 12/1: confirm the form is still open and whether proctors are still needed.",
-    ],
+    emailToken: "811347",
     sections: [
       {
         kind: "prose",
