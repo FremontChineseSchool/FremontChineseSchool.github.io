@@ -256,8 +256,9 @@ export const issues: NewsletterIssue[] = [
   {
     // Composed from Angela's notes in conversation (2026-12-01): wish everyone
     // a happy Thanksgiving, keep it simple, carry the general announcements.
-    // Calendar: every Google Calendar event 12/4–1/4, plus the ANCCS market
-    // and the proctor briefing. The proctor sign-up deadline (12/1) has passed,
+    // Calendar: every Google Calendar event 12/4–1/4 plus the proctor
+    // briefing; ANCCS market left off (Angela). AC Makeup Class 2 moved from
+    // 12/5 to Sun 12/6 per Angela (2026-12-01). The proctor sign-up deadline (12/1) has passed,
     // so the dated wording is dropped until Angela confirms it is still open.
     // Draft token generated with `openssl rand -hex 3`.
     date: "2026-12-04",
@@ -298,11 +299,7 @@ export const issues: NewsletterIssue[] = [
           {
             block: "list",
             items: [
-              { en: "**12/5/2026**: AC Makeup Class 2", zh: "**12/5/2026**：學分班補課二" },
-              {
-                en: "**12/6/2026** (Sun): ANCCS Winter Cultural & Creative Market",
-                zh: "**12/6/2026**（日）：北加州中文學校聯合會冬藏惜福文化創意市集",
-              },
+              { en: "**12/6/2026** (Sun): AC Makeup Class 2", zh: "**12/6/2026**（日）：學分班補課二" },
               {
                 en: "**12/12/2026**: Final Exam; Last Day of 1st Semester; Academic Contest proctor briefing (11 AM, Room 218)",
                 zh: "**12/12/2026**：期末考、第一學期最後一天；學術比賽監考說明會（上午 11 點，218 室）",

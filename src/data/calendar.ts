@@ -69,7 +69,7 @@ export const calendarEntries: CalendarEntry[] = [
   { date: '2026-11-14', week: 13,   sem: 1, events: [{ text: 'Fundraising Food Festival', textZh: '募款小吃義賣', type: 'event' }] },
   { date: '2026-11-21', week: 14,   sem: 1, events: [] },
   { date: '2026-11-28', week: null, sem: 1, noSchool: true, events: [{ text: 'No School — Thanksgiving', textZh: '不上課——感恩節', type: 'no-school' }] },
-  { date: '2026-12-05', week: 15,   sem: 1, events: [{ text: 'AC Makeup Class 2', textZh: '學分班補課二', type: 'ac' }] },
+  { date: '2026-12-05', week: 15,   sem: 1, events: [{ text: 'AC Makeup Class 2 (Sun 12/6)', textZh: '學分班補課二（12/6 週日）', type: 'ac' }] },
   { date: '2026-12-12', week: 16,   sem: 1, events: [
     { text: 'Final Exam', textZh: '期末考', type: 'exam' },
     { text: 'Last Day of 1st Semester', textZh: '第一學期最後一天', type: 'milestone' },
