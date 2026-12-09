@@ -254,6 +254,150 @@ export type NewsletterIssue = {
  */
 export const issues: NewsletterIssue[] = [
   {
+    // Composed from Angela's notes in conversation (2026-12-08): staff at the
+    // ANCCS Winter Market (12/6, announced in the 11/27 and 12/4 issues; two
+    // photos she sent, combined side by side); this week is the last week of
+    // class for the 1st semester (final exam 12/12), Academic Contest 12/19.
+    // Calendar: every Google Calendar event 12/11–1/11 plus the proctor briefing.
+    // Draft token generated with `openssl rand -hex 3`.
+    date: "2026-12-11",
+    label: { en: "December 11, 2026", zh: "2026年12月11日" },
+    summary: {
+      en: "Final exam and the last day of the 1st semester this Saturday, 12/12, then the Academic Contest on 12/19. Plus FCS at the ANCCS Winter Market.",
+      zh: "本週六 12/12 期末考、第一學期最後一天，12/19 學術比賽。另有本校參加北加州中文學校聯合會冬藏惜福市集的照片。",
+    },
+    draft: "edc7a1",
+    gaps: [
+      "Market photo caption: who is in the two photos (left to right)? Add names, or confirm no caption.",
+    ],
+    sections: [
+      {
+        kind: "prose",
+        title: { en: "A Note from the Principal", zh: "校長的話" },
+        blocks: [
+          { block: "prose", text: { en: "Dear FCS Families,", zh: "各位家長好：" } },
+          {
+            block: "prose",
+            text: {
+              en: "This Saturday, **12/12**, is our **final exam** and the **last day of class for the 1st semester**. The week after, **12/19**, is our **Academic Contest** (no regular classes). Thank you for a wonderful semester, and good luck to all our students!",
+              zh: "本週六 **12/12** 是**期末考**，也是**第一學期最後一天上課**。下週 **12/19** 是**學術比賽**（不上課）。感謝大家這學期的參與與支持，祝同學們考試順利！",
+            },
+          },
+        ],
+        signoff: {
+          en: "Warmly,\nAngela\nPrincipal, Fremont Chinese School",
+          zh: "謹上\n夏芷筠\n費利蒙中文學校校長",
+        },
+      },
+      {
+        kind: "prose",
+        title: { en: "FCS at the ANCCS Winter Market", zh: "本校參加冬藏惜福文化創意市集" },
+        blocks: [
+          {
+            block: "prose",
+            text: {
+              en: "FCS staff joined the Association of Northern California Chinese Schools (ANCCS) 2026 Winter Cultural & Creative Market on Sunday, 12/6. Thank you to everyone who came out!",
+              zh: "本校教職員於 12/6（日）參加北加州中文學校聯合會 2026 冬藏惜福文化創意市集。感謝所有到場支持的朋友！",
+            },
+          },
+          {
+            block: "image",
+            src: "/images/news/enews-2026-12-11-anccs-winter-market.jpg",
+            alt: {
+              en: "Two photos of FCS staff at the ANCCS Winter Market: a selfie in the busy market hall, and a group photo in front of a storybook library backdrop.",
+              zh: "本校教職員在冬藏惜福市集的兩張照片：熱鬧市集會場中的自拍，以及在童話圖書館背景前的合照。",
+            },
+          },
+        ],
+      },
+      {
+        kind: "prose",
+        title: { en: "School Calendar 2026–2027", zh: "學校行事曆 2026–2027" },
+        blocks: [
+          { block: "prose", text: { en: "**Coming event(s):**", zh: "**近期活動：**" } },
+          {
+            block: "list",
+            items: [
+              {
+                en: "**12/12/2026**: Final Exam; Last Day of 1st Semester; Academic Contest proctor briefing (11 AM, Room 218)",
+                zh: "**12/12/2026**：期末考、第一學期最後一天；學術比賽監考說明會（上午 11 點，218 室）",
+              },
+              {
+                en: "**12/19/2026**: Academic Contest; no classes (1st semester ends)",
+                zh: "**12/19/2026**：學術比賽；不上課（第一學期結束）",
+              },
+              {
+                en: "**12/26/2026 & 1/2/2027**: No school (Winter Break)",
+                zh: "**12/26/2026、1/2/2027**：不上課（寒假）",
+              },
+              {
+                en: "**1/9/2027**: First Day of 2nd Semester; 1st Semester Report Card",
+                zh: "**1/9/2027**：第二學期開學日；第一學期成績單",
+              },
+            ],
+          },
+        ],
+        links: [
+          {
+            label: { en: "Download calendar (Chinese)", zh: "下載行事曆（中文版）" },
+            href: "https://drive.google.com/file/d/1kUl_nhpdAC0WLE0r6smb2fSjDUzRmSdX/view",
+          },
+          {
+            label: { en: "Download calendar (English)", zh: "下載行事曆（英文版）" },
+            href: "https://drive.google.com/file/d/1mHm8B4-LnNZkqqOY8qMvG7OReWaconzM/view",
+          },
+        ],
+      },
+      {
+        kind: "callout",
+        title: {
+          en: "Donate & Double Your Contribution",
+          zh: "捐款與雙倍貢獻",
+        },
+        blocks: [
+          {
+            block: "prose",
+            text: {
+              en: "FCS is a non-profit 501(c) organization. Donations are tax-deductible (IRS tax ID: **94-2978949**) and help Fremont Chinese School continue to operate, teach Chinese courses, and pass on Chinese culture.",
+              zh: "費利蒙中文學校是一家非營利性 501(c) 組織。您可以透過向費利蒙中文學校捐款來享受稅務抵減（IRS tax ID: **94-2978949**）。您的捐款將幫助本校繼續運營、教授中文課程並傳承中華文化。",
+            },
+          },
+          {
+            block: "prose",
+            text: {
+              en: "**Double your contribution:** thank you for volunteering at school! Your employer may offer volunteer cash rewards, so please consider donating those rewards to Fremont Chinese School. [Instructions and an example](https://docs.google.com/presentation/d/1Op2TlZ4wFSz7epqziWHmEauqEa5FnqRJ5yJofqQhpqs/edit).",
+              zh: "**雙倍貢獻：**感謝您在學校擔任義工！您的雇主也許提供義工獎勵金，歡迎將這筆獎勵金捐助給學校。[捐款方式說明與範例](https://docs.google.com/presentation/d/1Op2TlZ4wFSz7epqziWHmEauqEa5FnqRJ5yJofqQhpqs/edit)。",
+            },
+          },
+        ],
+        cta: {
+          label: { en: "Donate", zh: "前往捐款" },
+          href: "/donate",
+        },
+      },
+      {
+        kind: "sponsors",
+        title: {
+          en: "2026 Yearbook Gold Sponsors",
+          zh: "2026 年刊金牌贊助商",
+        },
+        logos: [
+          {
+            name: "IvyMAX 飛達教育",
+            image: "/images/sponsors/ivymax.jpg",
+            href: "https://ivymax.com",
+          },
+          {
+            name: "Fremont United Auto Service Inc. 聯合汽車修理中心",
+            image: "/images/sponsors/fremont-united-auto.jpg",
+            // href omitted: fremontunitedautoservice.com had no DNS records
+            // on 2026-10-13 (domain registered, site down; Angela confirmed
+            // it's down). Logo runs unlinked; restore the href once it resolves.
+          },
+        ],
+      },
+    ],
+  },  {
     // Composed from Angela's notes in conversation (2026-12-01): wish everyone
     // a happy Thanksgiving, keep it simple, carry the general announcements.
     // Calendar: every Google Calendar event 12/4–1/4 plus the proctor
