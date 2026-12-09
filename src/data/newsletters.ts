@@ -269,6 +269,7 @@ export const issues: NewsletterIssue[] = [
     draft: "edc7a1",
     gaps: [
       "Market photo caption: who is in the two photos (left to right)? Add names, or confirm no caption.",
+      "AP practice test: how do parents sign up through FCS (contact or form) and by what date? Replace the TODO in both languages. NCACLS school registration runs 1/10-2/15/2027.",
     ],
     sections: [
       {
@@ -345,6 +346,71 @@ export const issues: NewsletterIssue[] = [
           {
             label: { en: "Download calendar (English)", zh: "下載行事曆（英文版）" },
             href: "https://drive.google.com/file/d/1mHm8B4-LnNZkqqOY8qMvG7OReWaconzM/view",
+          },
+        ],
+      },
+      {
+        kind: "prose",
+        title: { en: "General Announcements", zh: "其他公告" },
+        numbered: true,
+        blocks: [
+          {
+            block: "subhead",
+            text: {
+              en: "NCACLS 2027 Year of the Sheep Greeting Card Design Contest",
+              zh: "全美總會 2027 羊年春節賀年卡設計比賽",
+            },
+          },
+          {
+            block: "image",
+            src: "/images/news/enews-2026-12-11-sheep-card-contest.jpg",
+            alt: {
+              en: "Flyer for the 2027 Year of the Sheep Lunar New Year Greeting Card Design Contest, with contest groups, the entry deadline, and a QR code for online registration.",
+              zh: "2027 羊年春節賀年卡設計比賽宣傳單，列出比賽組別、報名截止日期及線上報名 QR Code。",
+            },
+          },
+          {
+            block: "prose",
+            text: {
+              en: "The National Council of Associations of Chinese Language Schools (NCACLS) invites students under 18 to design a Lunar New Year card. Make your card, take up to three photos, and upload them with the [entry form](https://forms.gle/axWm9aintjfQDLkB9) before the deadline. Entry is free, and each group has prizes.",
+              zh: "全美中文學校聯合總會邀請 18 歲以下在校生設計春節賀年卡。創作賀年卡並拍下照片（最多三張），於截止日前在線上[報名表](https://forms.gle/axWm9aintjfQDLkB9)上傳作品。免費參加，每組都有獎品！",
+            },
+          },
+          {
+            block: "prose",
+            text: {
+              en: "[Contest rules (English)](https://drive.google.com/file/d/1qVHKNn5m4v5gppUXeofCfx_mh_RWqah4/view) · [Contest rules (Chinese)](https://drive.google.com/file/d/1BcEIT9dvfJzRKSP92-VkLxIiCd8i4VKK/view) · Questions: [ltc@ncacls.net](mailto:ltc@ncacls.net)",
+              zh: "[中文簡章](https://drive.google.com/file/d/1BcEIT9dvfJzRKSP92-VkLxIiCd8i4VKK/view) · [英文簡章](https://drive.google.com/file/d/1qVHKNn5m4v5gppUXeofCfx_mh_RWqah4/view) · 問題請洽 [ltc@ncacls.net](mailto:ltc@ncacls.net)",
+            },
+          },
+          {
+            block: "subhead",
+            text: {
+              en: "NCACLS 2027 AP Chinese Practice Test",
+              zh: "全美中文學校聯合總會 2027 AP 中文預習考試",
+            },
+          },
+          {
+            block: "image",
+            src: "/images/news/enews-2026-12-11-ap-practice-test.jpg",
+            alt: {
+              en: "Flyer for the 2027 NCACLS AP Chinese Practice Test, with registration dates, eligibility, test dates and times by time zone.",
+              zh: "2027 全美 AP 中文預習考試宣傳單，列出報名日期、報名資格、考試日期及各時區考試時間。",
+            },
+          },
+          {
+            block: "prose",
+            text: {
+              en: "A practice test for students in grades 7–12 preparing for the College Board AP Chinese exam, following the **new 2027 AP format**. It is taken online from home and costs **$15** per student. Students need their own computer (not a school Chromebook or iPad) with Chinese typing, a headset and microphone. **Registration goes through FCS**, not individually: TODO.",
+              zh: "專為準備 College Board AP 中文考試的 7–12 年級學生舉辦，依照 **2027 年新版題型**。線上應考，每名考生 **$15**。須使用個人電腦（勿用學校 Chromebook 或 iPad），具備中文輸入功能，並備妥耳機及麥克風。**須經由本校統一報名**，不接受個人報名：TODO。",
+            },
+          },
+          {
+            block: "prose",
+            text: {
+              en: "[Full details (PDF, Chinese)](/2027_NCACLS_AP_Practice_Test_Info.pdf)",
+              zh: "[報名簡章（PDF）](/2027_NCACLS_AP_Practice_Test_Info.pdf)",
+            },
           },
         ],
       },
