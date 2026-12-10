@@ -357,6 +357,49 @@ export const issues: NewsletterIssue[] = [
           {
             block: "subhead",
             text: {
+              en: "8 FCS Students Win the 2026 ANCCS Student Volunteer Service Award",
+              zh: "恭喜本校 8 位同學榮獲 2026 北加州中文學校聯合會學生志工服務獎",
+            },
+          },
+          {
+            block: "image",
+            src: "/images/news/enews-2026-12-11-volunteer-service-award.jpg",
+            alt: {
+              en: "FCS award recipients holding their certificates at the ANCCS Student Volunteer Service Award ceremony.",
+              zh: "本校得獎同學在北加州中文學校聯合會學生志工服務獎頒獎典禮上手持獎狀合影。",
+            },
+          },
+          {
+            block: "prose",
+            text: {
+              en: "Congratulations to our 8 students on receiving the **2026 ANCCS 2nd Student Volunteer Service Award**! Thank you for your dedication to community service and cultural heritage beyond your busy academic schedules. We are so proud of you!",
+              zh: "恭喜本校 8 位同學榮獲**「2026年北加州中文學校聯合會（ANCCS）第二屆學生志工服務獎」**！感謝同學們在課業之餘積極走入社區，以行動實踐文化傳承與奉獻社會的精神，全校師生同感驕傲！",
+            },
+          },
+          {
+            block: "list",
+            items: [
+              {
+                en: "**Gold Award:** Cady Tan, Ethan Lin, Hsuan Tung Liu, Jessica Kan",
+                zh: "**金獎：**陳穎珊、林毅丞、劉軒彤、簡沛禧",
+              },
+              { en: "**Silver Award:** Isabel Wang", zh: "**銀獎：**王中芸" },
+              {
+                en: "**Bronze Award:** Jie Sen Goh, Qianyi Zhang, Ashley Chen",
+                zh: "**銅獎：**吳劼燊、张谦仪、陳以蓁",
+              },
+            ],
+          },
+          {
+            block: "prose",
+            text: {
+              en: "News coverage (Chinese): [Epoch Times](https://sf.epochtimes.com/2026/12/06/68559.html)",
+              zh: "大紀元報導：[閱讀全文](https://sf.epochtimes.com/2026/12/06/68559.html)",
+            },
+          },
+          {
+            block: "subhead",
+            text: {
               en: "NCACLS 2027 Year of the Sheep Greeting Card Design Contest",
               zh: "全美總會 2027 羊年春節賀年卡設計比賽",
             },
