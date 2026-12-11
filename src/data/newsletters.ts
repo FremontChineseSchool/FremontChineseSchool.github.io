@@ -382,7 +382,7 @@ export const issues: NewsletterIssue[] = [
               { en: "**Silver Award:** Isabel Wang", zh: "**銀獎：**王中芸" },
               {
                 en: "**Bronze Award:** Jie Sen Goh, Qianyi Zhang, Ashley Chen",
-                zh: "**銅獎：**吳劼燊、张谦仪、陳以蓁",
+                zh: "**銅獎：**吳劼燊、張謙儀、陳以蓁",
               },
             ],
           },
