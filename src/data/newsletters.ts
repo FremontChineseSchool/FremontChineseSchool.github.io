@@ -276,8 +276,8 @@ export const issues: NewsletterIssue[] = [
           {
             block: "prose",
             text: {
-              en: "This Saturday, **12/12**, is our **final exam** and the **last day of class for the 1st semester**. The week after, **12/19**, is our **Academic Contest** (no regular classes). Thank you for a wonderful semester, and good luck to all our students!",
-              zh: "本週六 **12/12** 是**期末考**，也是**第一學期最後一天上課**。下週 **12/19** 是**學術比賽**（不上課）。感謝大家這學期的參與與支持，祝同學們考試順利！",
+              en: "This Saturday, **12/12**, is our **final exam** and the **last day of class for the 1st semester**. The week after, **12/19**, is our **Academic Contest** (no regular classes). Thank you for a wonderful semester, and good luck to all our students! Wishing you and your family a happy holiday season, and see you in the new year!",
+              zh: "本週六 **12/12** 是**期末考**，也是**第一學期最後一天上課**。下週 **12/19** 是**學術比賽**（不上課）。感謝大家這學期的參與與支持，祝同學們考試順利！祝大家佳節愉快，新年快樂，我們新的一年見！",
             },
           },
         ],
