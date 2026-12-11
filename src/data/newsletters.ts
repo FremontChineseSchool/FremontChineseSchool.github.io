@@ -256,7 +256,7 @@ export const issues: NewsletterIssue[] = [
   {
     // Composed from Angela's notes in conversation (2026-12-08): staff at the
     // ANCCS Winter Market (12/6, announced in the 11/27 and 12/4 issues; two
-    // photos she sent, combined side by side); this week is the last week of
+    // photos she sent, combined side by side; no caption per Angela); this week is the last week of
     // class for the 1st semester (final exam 12/12), Academic Contest 12/19.
     // Calendar: every Google Calendar event 12/11–1/11 plus the proctor briefing.
     // Draft token generated with `openssl rand -hex 3`.
@@ -267,10 +267,6 @@ export const issues: NewsletterIssue[] = [
       zh: "本週六 12/12 期末考、第一學期最後一天，12/19 學術比賽。另有本校參加北加州中文學校聯合會冬藏惜福市集的照片。",
     },
     draft: "edc7a1",
-    gaps: [
-      "Market photo caption: who is in the two photos (left to right)? Add names, or confirm no caption.",
-      "AP practice test: how do parents sign up through FCS (contact or form) and by what date? Replace the TODO in both languages. NCACLS school registration runs 1/10-2/15/2027.",
-    ],
     sections: [
       {
         kind: "prose",
@@ -424,35 +420,6 @@ export const issues: NewsletterIssue[] = [
             text: {
               en: "[Contest rules (English)](https://drive.google.com/file/d/1qVHKNn5m4v5gppUXeofCfx_mh_RWqah4/view) · [Contest rules (Chinese)](https://drive.google.com/file/d/1BcEIT9dvfJzRKSP92-VkLxIiCd8i4VKK/view) · Questions: [ltc@ncacls.net](mailto:ltc@ncacls.net)",
               zh: "[中文簡章](https://drive.google.com/file/d/1BcEIT9dvfJzRKSP92-VkLxIiCd8i4VKK/view) · [英文簡章](https://drive.google.com/file/d/1qVHKNn5m4v5gppUXeofCfx_mh_RWqah4/view) · 問題請洽 [ltc@ncacls.net](mailto:ltc@ncacls.net)",
-            },
-          },
-          {
-            block: "subhead",
-            text: {
-              en: "NCACLS 2027 AP Chinese Practice Test",
-              zh: "全美中文學校聯合總會 2027 AP 中文預習考試",
-            },
-          },
-          {
-            block: "image",
-            src: "/images/news/enews-2026-12-11-ap-practice-test.jpg",
-            alt: {
-              en: "Flyer for the 2027 NCACLS AP Chinese Practice Test, with registration dates, eligibility, test dates and times by time zone.",
-              zh: "2027 全美 AP 中文預習考試宣傳單，列出報名日期、報名資格、考試日期及各時區考試時間。",
-            },
-          },
-          {
-            block: "prose",
-            text: {
-              en: "A practice test for students in grades 7–12 preparing for the College Board AP Chinese exam, following the **new 2027 AP format**. It is taken online from home and costs **$15** per student. Students need their own computer (not a school Chromebook or iPad) with Chinese typing, a headset and microphone. **Registration goes through FCS**, not individually: TODO.",
-              zh: "專為準備 College Board AP 中文考試的 7–12 年級學生舉辦，依照 **2027 年新版題型**。線上應考，每名考生 **$15**。須使用個人電腦（勿用學校 Chromebook 或 iPad），具備中文輸入功能，並備妥耳機及麥克風。**須經由本校統一報名**，不接受個人報名：TODO。",
-            },
-          },
-          {
-            block: "prose",
-            text: {
-              en: "[Full details (PDF, Chinese)](/2027_NCACLS_AP_Practice_Test_Info.pdf)",
-              zh: "[報名簡章（PDF）](/2027_NCACLS_AP_Practice_Test_Info.pdf)",
             },
           },
         ],
