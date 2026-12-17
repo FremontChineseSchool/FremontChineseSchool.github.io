@@ -257,7 +257,8 @@ export const issues: NewsletterIssue[] = [
     // Composed from Angela's notes in conversation (2026-12-17): headline makes
     // clear 12/19 is the Academic Contest only (no language or elective
     // classes); contest details are in the portal ("log into the website" read
-    // as portal.fremontchineseschool.org, the site parents log into). General
+    // as the school portal; Angela gave the URL fcsapp.faypier.com/users/login).
+    // Holiday greeting added at her request. General
     // update: principal, vice principal, Deborah and 尹清賢 attended the ANCCS
     // board meeting at Green Mountain Retreat on Sun 12/13; photo, no caption.
     // Calendar: every Google Calendar event 12/18–1/18.
@@ -266,7 +267,7 @@ export const issues: NewsletterIssue[] = [
     label: { en: "December 18, 2026", zh: "2026年12月18日" },
     headline: { en: "12/19: ACADEMIC CONTEST ONLY, NO CLASSES", zh: "12/19 僅舉行學術比賽，不上課" },
     summary: {
-      en: "Saturday, 12/19 is the Academic Contest only, with no language or elective classes. Log into the FCS portal for contest details.",
+      en: "Saturday, 12/19 is the Academic Contest only, with no language or elective classes. Log into the FCS school portal for contest details.",
       zh: "12/19（六）僅舉行學術比賽，中文課及選修課均不上課。比賽詳情請登入 FCS 校務系統查看。",
     },
     draft: "52cefa",
@@ -279,15 +280,15 @@ export const issues: NewsletterIssue[] = [
           {
             block: "prose",
             text: {
-              en: "This Saturday, **12/19**, is our **Academic Contest only**. There are **no language or elective classes** that day. For your student's contest details, please **log into the [FCS portal](https://portal.fremontchineseschool.org)**.",
-              zh: "本週六 **12/19** **僅舉行學術比賽**，當天**中文課及選修課均不上課**。參賽同學的比賽詳情，請**登入 [FCS 校務系統](https://portal.fremontchineseschool.org)** 查看。",
+              en: "This Saturday, **12/19**, is our **Academic Contest only**. There are **no language or elective classes** that day. For your student's contest details, please **log into the [FCS school portal](https://fcsapp.faypier.com/users/login)**.",
+              zh: "本週六 **12/19** **僅舉行學術比賽**，當天**中文課及選修課均不上課**。參賽同學的比賽詳情，請**登入 [FCS 校務系統](https://fcsapp.faypier.com/users/login)** 查看。",
             },
           },
           {
             block: "prose",
             text: {
-              en: "Good luck to all our contestants!",
-              zh: "祝所有參賽同學比賽順利！",
+              en: "Good luck to all our contestants! Wishing you and your family a happy holiday season, and we look forward to seeing everyone back on **1/9** for the 2nd semester.",
+              zh: "祝所有參賽同學比賽順利！也祝大家佳節愉快、新年快樂，**1/9** 第二學期開學再見！",
             },
           },
         ],
