@@ -416,6 +416,7 @@ export const issues: NewsletterIssue[] = [
               en: "[Contest rules (English)](https://drive.google.com/file/d/1qVHKNn5m4v5gppUXeofCfx_mh_RWqah4/view) · [Contest rules (Chinese)](https://drive.google.com/file/d/1BcEIT9dvfJzRKSP92-VkLxIiCd8i4VKK/view) · Questions: [ltc@ncacls.net](mailto:ltc@ncacls.net)",
               zh: "[中文簡章](https://drive.google.com/file/d/1BcEIT9dvfJzRKSP92-VkLxIiCd8i4VKK/view) · [英文簡章](https://drive.google.com/file/d/1qVHKNn5m4v5gppUXeofCfx_mh_RWqah4/view) · 問題請洽 [ltc@ncacls.net](mailto:ltc@ncacls.net)",
             },
+          },
         ],
       },
       {
