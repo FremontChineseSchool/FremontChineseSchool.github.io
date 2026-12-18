@@ -258,7 +258,8 @@ export const issues: NewsletterIssue[] = [
     // clear 12/19 is the Academic Contest only (no language or elective
     // classes); contest details are in the portal ("log into the website" read
     // as the school portal; Angela gave the URL fcsapp.faypier.com/users/login).
-    // Holiday greeting added at her request. General
+    // Holiday greeting added at her request. Contest section from Carol Wu's
+    // 校內學術比賽通知 email (12/17): tickets, app shutdown, room changes. General
     // update: principal, vice principal, Deborah and 尹清賢 attended the ANCCS
     // board meeting at Green Mountain Retreat on Sun 12/13; photo, no caption.
     // Calendar: every Google Calendar event 12/18–1/18.
@@ -267,8 +268,8 @@ export const issues: NewsletterIssue[] = [
     label: { en: "December 18, 2026", zh: "2026年12月18日" },
     headline: { en: "12/19: ACADEMIC CONTEST ONLY, NO CLASSES", zh: "12/19 僅舉行學術比賽，不上課" },
     summary: {
-      en: "Saturday, 12/19 is the Academic Contest only, with no language or elective classes. Log into the FCS school portal for contest details.",
-      zh: "12/19（六）僅舉行學術比賽，中文課及選修課均不上課。比賽詳情請登入 FCS 校務系統查看。",
+      en: "Saturday, 12/19 is the Academic Contest only, with no language or elective classes. Print your admission ticket from the FCS app by 9 AM Saturday.",
+      zh: "12/19（六）僅舉行學術比賽，中文課及選修課均不上課。請於週六上午 9 點前在 FCS 系統列印准考證。",
     },
     draft: "52cefa",
     sections: [
@@ -280,8 +281,8 @@ export const issues: NewsletterIssue[] = [
           {
             block: "prose",
             text: {
-              en: "This Saturday, **12/19**, is our **Academic Contest only**. There are **no language or elective classes** that day. For your student's contest details, please **log into the [FCS school portal](https://fcsapp.faypier.com/users/login)**.",
-              zh: "本週六 **12/19** **僅舉行學術比賽**，當天**中文課及選修課均不上課**。參賽同學的比賽詳情，請**登入 [FCS 校務系統](https://fcsapp.faypier.com/users/login)** 查看。",
+              en: "This Saturday, **12/19**, is our **Academic Contest only**. There are **no language or elective classes** that day. Please see the contest details below, and remember to **print your admission ticket**.",
+              zh: "本週六 **12/19** **僅舉行學術比賽**，當天**中文課及選修課均不上課**。比賽詳情請見下方，並請記得**列印准考證**。",
             },
           },
           {
@@ -296,6 +297,36 @@ export const issues: NewsletterIssue[] = [
           en: "Warmly,\nAngela\nPrincipal, Fremont Chinese School",
           zh: "謹上\n夏芷筠\n費利蒙中文學校校長",
         },
+      },
+      {
+        kind: "prose",
+        title: { en: "Academic Contest: Saturday, 12/19", zh: "校內學術比賽：12/19（六）" },
+        blocks: [
+          {
+            block: "prose",
+            text: {
+              en: "**9:00 AM to 1:00 PM** at Irvington High School. **No ticket, no test:** every contestant must bring a printed **admission ticket**. One ticket covers all the contests your student registered for, and must be shown to the proctor before entering the classroom.",
+              zh: "**上午 9 點至下午 1 點**於 Irvington High School 舉行。**沒有准考證不能應考：**請參賽學生列印**准考證**備查。所有比賽項目都用同一張准考證，進入考場前需出示給監考老師。",
+            },
+          },
+          {
+            block: "list",
+            items: [
+              {
+                en: "**Print your ticket by 9:00 AM Saturday.** The FCS app shuts down permanently on 12/19. Log into the [FCS app](https://fcsapp.faypier.com/users/login), click **Schedule** under your student on the My Students page, then **PRINT**. [Step-by-step guide](https://drive.google.com/file/d/1dw8TimFXRXkcTLLKsja-vij4n7dFp1c4/view)",
+                zh: "**請於週六上午 9 點前列印准考證。**FCS 系統將於 12/19 永久關閉。登入 [FCS 系統](https://fcsapp.faypier.com/users/login)，在 My Students 網頁點選學生資料框裡的 **Schedule**，再點選 **PRINT**。[列印步驟說明](https://drive.google.com/file/d/1dw8TimFXRXkcTLLKsja-vij4n7dFp1c4/view)",
+              },
+              {
+                en: "**Room change:** Western Drawing has moved to **Room 232**.",
+                zh: "**教室更改：**西畫改到 **232 號教室**。",
+              },
+              {
+                en: "**Room 228** is the student and parent lounge.",
+                zh: "**228 號教室**為學生及家長休息室。",
+              },
+            ],
+          },
+        ],
       },
       {
         kind: "prose",
