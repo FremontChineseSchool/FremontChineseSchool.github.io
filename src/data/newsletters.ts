@@ -417,6 +417,35 @@ export const issues: NewsletterIssue[] = [
               zh: "[中文簡章](https://drive.google.com/file/d/1BcEIT9dvfJzRKSP92-VkLxIiCd8i4VKK/view) · [英文簡章](https://drive.google.com/file/d/1qVHKNn5m4v5gppUXeofCfx_mh_RWqah4/view) · 問題請洽 [ltc@ncacls.net](mailto:ltc@ncacls.net)",
             },
           },
+          {
+            block: "subhead",
+            text: {
+              en: "Taiwan OCAC 2027 Language Study Program for Compatriot Youth",
+              zh: "僑委會 2027 海外青年語文研習班",
+            },
+          },
+          {
+            block: "image",
+            src: "/images/news/enews-2026-12-18-ocac-language-program.jpg",
+            alt: {
+              en: "Flyer for Taiwan OCAC's 2027 Language Study Program for Compatriot Youth, showing a Formosan black bear reading a Mandarin book, with applications opening January 1, 2027.",
+              zh: "僑委會 2027 海外青年語文研習班宣傳單，台灣黑熊捧讀華語書，2027 年 1 月 1 日開放報名。",
+            },
+          },
+          {
+            block: "prose",
+            text: {
+              en: "Taiwan's Overseas Community Affairs Council (OCAC) offers Mandarin study programs for teens and young adults. For families in the U.S., the **Global Program** includes an online Spring Class (weekends, 3/6–4/25, ages 14–19) and in-person Summer Classes in Taiwan (6/20–7/10 or 7/18–8/14, ages 14–21). Applications open **1/1/2027**; deadlines vary by class, starting **2/12** for the Spring Class.",
+              zh: "僑務委員會為海外青年開設華語文研習班。美國地區可報名**全球班**：遠距視訊春季班（3/6–4/25 每週六、日，14 至未滿 20 歲）及赴臺實體暑期班（6/20–7/10 或 7/18–8/14，14 至未滿 22 歲）。**2027/1/1** 開放報名，各梯次截止日不同，春季班最早於 **2/12** 截止。",
+            },
+          },
+          {
+            block: "prose",
+            text: {
+              en: "[Program details (English)](https://www.ocac.gov.tw/OCAC/Eng/Pages/VDetail.aspx?nodeid=7848&pid=92359119) · [Program details (Chinese)](https://www.ocac.gov.tw/OCAC/Pages/VDetail.aspx?nodeid=1378&pid=92358212)",
+              zh: "[活動詳情（中文）](https://www.ocac.gov.tw/OCAC/Pages/VDetail.aspx?nodeid=1378&pid=92358212) · [活動詳情（英文）](https://www.ocac.gov.tw/OCAC/Eng/Pages/VDetail.aspx?nodeid=7848&pid=92359119)",
+            },
+          },
         ],
       },
       {
