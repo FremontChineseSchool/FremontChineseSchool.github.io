@@ -271,7 +271,7 @@ export const issues: NewsletterIssue[] = [
       en: "Saturday, 12/19 is the Academic Contest only, with no language or elective classes. Print your admission ticket from the FCS app by 9 AM Saturday.",
       zh: "12/19（六）僅舉行學術比賽，中文課及選修課均不上課。請於週六上午 9 點前在 FCS 系統列印准考證。",
     },
-    draft: "52cefa",
+    emailToken: "52cefa",
     sections: [
       {
         kind: "prose",
