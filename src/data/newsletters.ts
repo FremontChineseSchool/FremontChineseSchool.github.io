@@ -377,8 +377,8 @@ export const issues: NewsletterIssue[] = [
           {
             block: "prose",
             text: {
-              en: "Open to students and TAs of member schools, and TCML students. Record one complete Chinese song (between 11/1 and 12/31, no editing) and upload it to YouTube as \"Unlisted.\" $20 fee, **due 12/31**. Winners get gift cards and e-certificates.",
-              zh: "全美中文學校聯合總會主辦。在校生、助教及 TCML 學生皆可參加：錄製一首完整中文歌曲（11/1–12/31 間錄製、不可後製），以「非公開」上傳 YouTube。報名費 $20，**12/31 截止**，得獎者有禮卡及電子獎狀。",
+              en: "Open to students and TAs of member schools, and TCML students. Record one complete Chinese song (between 11/1 and 12/31, no editing) and upload it to YouTube as \"Unlisted.\" $20 fee, **due by 8:00 PM Pacific on 12/31**. Winners get gift cards and e-certificates.",
+              zh: "全美中文學校聯合總會主辦。在校生、助教及 TCML 學生皆可參加：錄製一首完整中文歌曲（11/1–12/31 間錄製、不可後製），以「非公開」上傳 YouTube。報名費 $20，**12/31 美西時間晚上 8 點截止**，得獎者有禮卡及電子獎狀。",
             },
           },
           {
