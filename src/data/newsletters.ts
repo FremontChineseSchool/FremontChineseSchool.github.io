@@ -254,6 +254,250 @@ export type NewsletterIssue = {
  */
 export const issues: NewsletterIssue[] = [
   {
+    // Drafted by Angela on mobile and handed over as an HTML file (2026-12-21).
+    // Copy is as drafted. Card contest and OCAC program carried forward under
+    // the keep-until-deadline rule; Donate and Sponsors are the standing blocks.
+    // Dated Wed 12/23, off the usual Friday send.
+    date: "2026-12-23",
+    label: { en: "December 23, 2026", zh: "2026年12月23日" },
+    headline: {
+      en: "Academic Contest Winners; No School 12/26 & 1/2",
+      zh: "學術比賽優勝名單；12/26、1/2 不上課",
+    },
+    summary: {
+      en: "Congratulations to our Academic Contest winners! No school on 12/26 or 1/2 for Winter Break; the 2nd semester starts 1/9.",
+      zh: "恭喜校內學術比賽得獎同學！12/26 與 1/2 寒假不上課，1/9 第二學期開學。",
+    },
+    emailToken: "b5fa0c",
+    sections: [
+      {
+        kind: "prose",
+        title: { en: "A Note from the Principal", zh: "校長的話" },
+        blocks: [
+          { block: "prose", text: { en: "Dear FCS Families,", zh: "各位家長好：" } },
+          {
+            block: "prose",
+            text: {
+              en: "Our Academic Contest on 12/19 was a success! Congratulations to all our winners, and a round of applause for every student who took part. Thank you to our teachers, staff and parent volunteers.",
+              zh: "12/19 的校內學術比賽圓滿結束！恭喜所有得獎同學，也為每一位勇敢參賽的孩子鼓掌。感謝老師、工作人員及志工家長的付出。",
+            },
+          },
+          {
+            block: "prose",
+            text: {
+              en: "A reminder: there is **no school on 12/26 or 1/2** (Winter Break). We return on **1/9** for the 2nd semester. Happy holidays and Happy New Year!",
+              zh: "提醒大家：**12/26 與 1/2 寒假停課兩週**，**1/9** 第二學期開學。祝大家佳節愉快、新年快樂！",
+            },
+          },
+        ],
+        signoff: {
+          en: "Warmly,\nAngela\nPrincipal, Fremont Chinese School",
+          zh: "謹上\n夏芷筠\n費利蒙中文學校校長",
+        },
+      },
+      {
+        kind: "prose",
+        title: { en: "Academic Contest Winners", zh: "校內學術比賽優勝名單" },
+        blocks: [
+          {
+            block: "prose",
+            text: {
+              en: "First-place winners will go on to represent FCS at the ANCCS (北加州中文學校聯合會) academic contest.",
+              zh: "各項第一名同學將代表本校參加北加州中文學校聯合會學術比賽。",
+            },
+          },
+          {
+            block: "image",
+            src: "/images/news/enews-2026-12-23-contest-winners.png",
+            alt: {
+              en: "Table of the 2026-2027 FCS Academic Contest winners by category and age group. The same list is in the PDF linked below.",
+              zh: "2026-2027 校內學術比賽優勝名單表格，依比賽項目及組別列出；同一份名單請見下方 PDF。",
+            },
+          },
+        ],
+        links: [
+          {
+            label: { en: "Download the winners list (PDF)", zh: "下載優勝名單 PDF" },
+            href: "/FCS_2026-2027_Academic_Contest_Winners.pdf",
+          },
+          {
+            label: { en: "View contest photos", zh: "看比賽照片" },
+            href: "https://photos.app.goo.gl/5Yzxy41zbWWiXSNw8",
+          },
+        ],
+      },
+      {
+        kind: "prose",
+        title: { en: "School Calendar 2026–2027", zh: "學校行事曆 2026–2027" },
+        blocks: [
+          { block: "prose", text: { en: "**Coming event(s):**", zh: "**近期活動：**" } },
+          {
+            block: "list",
+            items: [
+              {
+                en: "**12/26/2026 & 1/2/2027**: No school (Winter Break)",
+                zh: "**12/26/2026、1/2/2027**：不上課（寒假）",
+              },
+              {
+                en: "**1/9/2027**: First Day of 2nd Semester; 1st Semester Report Card",
+                zh: "**1/9/2027**：第二學期開學日；第一學期成績單",
+              },
+            ],
+          },
+        ],
+        links: [
+          {
+            label: { en: "Download calendar (Chinese)", zh: "下載行事曆（中文版）" },
+            href: "https://drive.google.com/file/d/1kUl_nhpdAC0WLE0r6smb2fSjDUzRmSdX/view",
+          },
+          {
+            label: { en: "Download calendar (English)", zh: "下載行事曆（英文版）" },
+            href: "https://drive.google.com/file/d/1mHm8B4-LnNZkqqOY8qMvG7OReWaconzM/view",
+          },
+        ],
+      },
+      {
+        kind: "prose",
+        title: { en: "General Announcements", zh: "其他公告" },
+        numbered: true,
+        blocks: [
+          {
+            block: "subhead",
+            text: { en: "🔥 NCACLS Video Singing Contest 🔥", zh: "🔥《歌唱影片大賽》開放報名 🔥" },
+          },
+          {
+            block: "image",
+            src: "/images/news/enews-2026-12-23-singing-contest.jpg",
+            alt: {
+              en: "Flyer for the Video Singing Contest, with contest groups, the $20 fee, the December 31, 2026 deadline and a registration QR code.",
+              zh: "歌唱影片大賽宣傳單，列出比賽組別、報名費 $20、2026 年 12 月 31 日截止日期及報名 QR Code。",
+            },
+          },
+          {
+            block: "prose",
+            text: {
+              en: "Open to students and TAs of member schools, and TCML students. Record one complete Chinese song (between 11/1 and 12/31, no editing) and upload it to YouTube as \"Unlisted.\" $20 fee, **due 12/31**. Winners get gift cards and e-certificates.",
+              zh: "全美中文學校聯合總會主辦。在校生、助教及 TCML 學生皆可參加：錄製一首完整中文歌曲（11/1–12/31 間錄製、不可後製），以「非公開」上傳 YouTube。報名費 $20，**12/31 截止**，得獎者有禮卡及電子獎狀。",
+            },
+          },
+          {
+            block: "prose",
+            text: {
+              en: "[Contest details](https://t.ly/z4Eo7) · [Register](https://t.ly/zMzfJ) · Questions: [ltc@ncacls.net](mailto:ltc@ncacls.net)",
+              zh: "[比賽簡章](https://t.ly/OW7K7) · [報名](https://t.ly/zMzfJ) · 問題請洽 [ltc@ncacls.net](mailto:ltc@ncacls.net)",
+            },
+          },
+          {
+            block: "subhead",
+            text: {
+              en: "NCACLS 2027 Year of the Sheep Greeting Card Design Contest",
+              zh: "全美總會 2027 羊年春節賀年卡設計比賽",
+            },
+          },
+          {
+            block: "image",
+            src: "/images/news/enews-2026-12-11-sheep-card-contest.jpg",
+            alt: {
+              en: "Flyer for the 2027 Year of the Sheep Lunar New Year Greeting Card Design Contest, with contest groups, the entry deadline, and a QR code for online registration.",
+              zh: "2027 羊年春節賀年卡設計比賽宣傳單，列出比賽組別、報名截止日期及線上報名 QR Code。",
+            },
+          },
+          {
+            block: "prose",
+            text: {
+              en: "The National Council of Associations of Chinese Language Schools (NCACLS) invites students under 18 to design a Lunar New Year card. Make your card, take up to three photos, and upload them with the [entry form](https://forms.gle/axWm9aintjfQDLkB9) by **8:00 PM Pacific on 1/31/2027**. Entry is free, and each group has prizes.",
+              zh: "全美中文學校聯合總會邀請 18 歲以下在校生設計春節賀年卡。創作賀年卡並拍下照片（最多三張），於 **2027/1/31 美西時間晚上 8 點**前在線上[報名表](https://forms.gle/axWm9aintjfQDLkB9)上傳作品。免費參加，每組都有獎品！",
+            },
+          },
+          {
+            block: "prose",
+            text: {
+              en: "[Contest rules (English)](https://drive.google.com/file/d/1qVHKNn5m4v5gppUXeofCfx_mh_RWqah4/view) · [Contest rules (Chinese)](https://drive.google.com/file/d/1BcEIT9dvfJzRKSP92-VkLxIiCd8i4VKK/view) · Questions: [ltc@ncacls.net](mailto:ltc@ncacls.net)",
+              zh: "[中文簡章](https://drive.google.com/file/d/1BcEIT9dvfJzRKSP92-VkLxIiCd8i4VKK/view) · [英文簡章](https://drive.google.com/file/d/1qVHKNn5m4v5gppUXeofCfx_mh_RWqah4/view) · 問題請洽 [ltc@ncacls.net](mailto:ltc@ncacls.net)",
+            },
+          },
+          {
+            block: "subhead",
+            text: {
+              en: "Taiwan OCAC 2027 Language Study Program for Compatriot Youth",
+              zh: "僑委會 2027 海外青年語文研習班",
+            },
+          },
+          {
+            block: "image",
+            src: "/images/news/enews-2026-12-18-ocac-language-program.jpg",
+            alt: {
+              en: "Flyer for Taiwan OCAC's 2027 Language Study Program for Compatriot Youth, showing a Formosan black bear reading a Mandarin book, with applications opening January 1, 2027.",
+              zh: "僑委會 2027 海外青年語文研習班宣傳單，台灣黑熊捧讀華語書，2027 年 1 月 1 日開放報名。",
+            },
+          },
+          {
+            block: "prose",
+            text: {
+              en: "Taiwan's Overseas Community Affairs Council (OCAC) offers Mandarin study programs for teens and young adults. For families in the U.S., the **Global Program** includes an online Spring Class (weekends, 3/6–4/25, ages 14–19) and in-person Summer Classes in Taiwan (6/20–7/10 or 7/18–8/14, ages 14–21). Applications open **1/1/2027**; deadlines vary by class, starting **2/12** for the Spring Class.",
+              zh: "僑務委員會為海外青年開設華語文研習班。美國地區可報名**全球班**：遠距視訊春季班（3/6–4/25 每週六、日，14 至未滿 20 歲）及赴臺實體暑期班（6/20–7/10 或 7/18–8/14，14 至未滿 22 歲）。**2027/1/1** 開放報名，各梯次截止日不同，春季班最早於 **2/12** 截止。",
+            },
+          },
+          {
+            block: "prose",
+            text: {
+              en: "[Program details (English)](https://www.ocac.gov.tw/OCAC/Eng/Pages/VDetail.aspx?nodeid=7848&pid=92359119) · [Program details (Chinese)](https://www.ocac.gov.tw/OCAC/Pages/VDetail.aspx?nodeid=1378&pid=92358212)",
+              zh: "[活動詳情（中文）](https://www.ocac.gov.tw/OCAC/Pages/VDetail.aspx?nodeid=1378&pid=92358212) · [活動詳情（英文）](https://www.ocac.gov.tw/OCAC/Eng/Pages/VDetail.aspx?nodeid=7848&pid=92359119)",
+            },
+          },
+        ],
+      },
+      {
+        kind: "callout",
+        title: {
+          en: "Donate & Double Your Contribution",
+          zh: "捐款與雙倍貢獻",
+        },
+        blocks: [
+          {
+            block: "prose",
+            text: {
+              en: "FCS is a non-profit 501(c) organization. Donations are tax-deductible (IRS tax ID: **94-2978949**) and help Fremont Chinese School continue to operate, teach Chinese courses, and pass on Chinese culture.",
+              zh: "費利蒙中文學校是一家非營利性 501(c) 組織。您可以透過向費利蒙中文學校捐款來享受稅務抵減（IRS tax ID: **94-2978949**）。您的捐款將幫助本校繼續運營、教授中文課程並傳承中華文化。",
+            },
+          },
+          {
+            block: "prose",
+            text: {
+              en: "**Double your contribution:** thank you for volunteering at school! Your employer may offer volunteer cash rewards, so please consider donating those rewards to Fremont Chinese School. [Instructions and an example](https://docs.google.com/presentation/d/1Op2TlZ4wFSz7epqziWHmEauqEa5FnqRJ5yJofqQhpqs/edit).",
+              zh: "**雙倍貢獻：**感謝您在學校擔任義工！您的雇主也許提供義工獎勵金，歡迎將這筆獎勵金捐助給學校。[捐款方式說明與範例](https://docs.google.com/presentation/d/1Op2TlZ4wFSz7epqziWHmEauqEa5FnqRJ5yJofqQhpqs/edit)。",
+            },
+          },
+        ],
+        cta: {
+          label: { en: "Donate", zh: "前往捐款" },
+          href: "/donate",
+        },
+      },
+      {
+        kind: "sponsors",
+        title: {
+          en: "2026 Yearbook Gold Sponsors",
+          zh: "2026 年刊金牌贊助商",
+        },
+        logos: [
+          {
+            name: "IvyMAX 飛達教育",
+            image: "/images/sponsors/ivymax.jpg",
+            href: "https://ivymax.com",
+          },
+          {
+            name: "Fremont United Auto Service Inc. 聯合汽車修理中心",
+            image: "/images/sponsors/fremont-united-auto.jpg",
+            // href omitted: fremontunitedautoservice.com had no DNS records
+            // on 2026-10-13 (domain registered, site down; Angela confirmed
+            // it's down). Logo runs unlinked; restore the href once it resolves.
+          },
+        ],
+      },
+    ],
+  },
+  {
     // Composed from Angela's notes in conversation (2026-12-17): headline makes
     // clear 12/19 is the Academic Contest only (no language or elective
     // classes); contest details are in the portal ("log into the website" read
