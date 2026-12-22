@@ -257,9 +257,10 @@ export const issues: NewsletterIssue[] = [
     // Drafted by Angela on mobile and handed over as an HTML file (2026-12-21).
     // Copy is as drafted. Card contest and OCAC program carried forward under
     // the keep-until-deadline rule; Donate and Sponsors are the standing blocks.
-    // Dated Wed 12/23, off the usual Friday send.
-    date: "2026-12-23",
-    label: { en: "December 23, 2026", zh: "2026年12月23日" },
+    // Sent Tue 12/22 at 10 AM (Angela), off the usual Friday send; drafted as
+    // 12/23, so the image filenames carry that date.
+    date: "2026-12-22",
+    label: { en: "December 22, 2026", zh: "2026年12月22日" },
     headline: {
       en: "Academic Contest Winners; No School 12/26 & 1/2",
       zh: "學術比賽優勝名單；12/26、1/2 不上課",
