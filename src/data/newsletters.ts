@@ -384,8 +384,8 @@ export const issues: NewsletterIssue[] = [
           {
             block: "prose",
             text: {
-              en: "[Contest details](https://t.ly/z4Eo7) · [Register](https://t.ly/zMzfJ) · Questions: [ltc@ncacls.net](mailto:ltc@ncacls.net)",
-              zh: "[比賽簡章](https://t.ly/OW7K7) · [報名](https://t.ly/zMzfJ) · 問題請洽 [ltc@ncacls.net](mailto:ltc@ncacls.net)",
+              en: "[Contest details](https://drive.google.com/file/d/1DgLaDXxFJyv7JaDHxpZjHYe4Xfpq_FKu/view) · [Register](https://docs.google.com/forms/d/e/1FAIpQLSfDHWWjjl0zra3vJO-0hETN5n7US1BA9t5f8CEnS-pkvauK7g/viewform) · Questions: [ltc@ncacls.net](mailto:ltc@ncacls.net)",
+              zh: "[比賽簡章](https://drive.google.com/file/d/1wELmgrUIHKnKN2g_OYSsCO1aMYattK2m/view) · [報名](https://docs.google.com/forms/d/e/1FAIpQLSfDHWWjjl0zra3vJO-0hETN5n7US1BA9t5f8CEnS-pkvauK7g/viewform) · 問題請洽 [ltc@ncacls.net](mailto:ltc@ncacls.net)",
             },
           },
           {
